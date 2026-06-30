@@ -1,0 +1,26 @@
+# Python 打包环境（327MB，不提交）
+python-env/
+python-env/**/*
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 运行生成的截图目录
+Pitch/
+Pitch/**/*
+
+# 配置文件（包含用户敏感信息）
+config.json
+
+# 操作系统文件
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Git
+*.zip
